@@ -4,12 +4,37 @@
   <style>
     body {
       width: 300px;
+      padding: 15px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    h1 {
+      font-size: 18px;
+      margin: 0 0 10px 0;
+    }
+    p {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #333;
+    }
+    .status {
+      background: #e8f5e9;
+      border-left: 3px solid #4caf50;
       padding: 10px;
+      margin-top: 10px;
+      font-size: 13px;
     }
   </style>
 </head>
 <body>
-  <h1>Hello!</h1>
-  <p>This is my first Chrome extension.</p>
+  <h1>🎬 Film Plot Actor Names</h1>
+  <p>This extension automatically replaces character names with actor names in Wikipedia film plot summaries.</p>
+  <div class="status">
+    <strong>How it works:</strong>
+    <ul style="margin: 5px 0; padding-left: 20px;">
+      <li>Visit a Wikipedia film page</li>
+      <li>Character names in the Plot section will be replaced with actor names</li>
+      <li>Hover over names to see the original character name</li>
+    </ul>
+  </div>
 </body>
 </html>

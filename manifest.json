@@ -1,11 +1,24 @@
 {
   "manifest_version": 3,
-  "name": "My First Extension",
+  "name": "Film Plot Actor Names",
   "version": "1.0",
-  "description": "A basic Chrome extension",
+  "description": "Replaces character names with actor names in Wikipedia film plot summaries",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://en.wikipedia.org/wiki/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://en.wikipedia.org/wiki/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
   "action": {
     "default_popup": "popup.html",
     "default_icon": "icon.png"
-  },
-  "permissions": []
+  }
 }
